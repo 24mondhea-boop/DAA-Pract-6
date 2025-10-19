@@ -1,6 +1,6 @@
 ## DAA Lab
 
-### Practical - 5
+### Practical - 6
 
 ##### Name:-Anurag Mondhe
 ##### Roll No. :- B3-36
