@@ -59,3 +59,15 @@ int main() {
     printf("\nMinimum expected cost of OBST: %.4f\n", c[0][n]);
     return 0;
 }
+
+/* Output 
+Enter number of book IDs (n): 4
+Enter sorted book IDs:
+10 20 30 40
+Enter 4 probabilities for successful searches (p[i]):
+0.1 0.2 0.4 0.3
+Enter 5 probabilities for unsuccessful searches (q[i]):
+0.05 0.1 0.05 0.05 0.1
+
+Minimum expected cost of OBST: 2.5500
+*/
